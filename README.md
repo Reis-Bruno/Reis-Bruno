@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi I'm Bruno<br>🔭 Computer Engineering Student<br>👯 Working at WEG as a Sales Analyst.<br>🌱 Currently studying Data Analysis.
+👋 Hi I'm Bruno<br>🔭 Computer Engineer<br>👯 Data Analyst.<br>🌱 Currently studying Data Science.
 
 
 ## 🌐 Socials:
